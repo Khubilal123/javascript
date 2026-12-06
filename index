@@ -2,33 +2,73 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Photo Gallery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
   <link rel="stylesheet" href="css/gallery.css">
   <script src="js/gallery.js"></script>
 </head>
-<body>
+<body onload="addTabFocus()">
 
-  <div id="image">
-    Hover over an image below to display here.
-  </div>
+  <header>
+    <h1>Interactive Photo Gallery</h1>
+    <h2>Hover or Tab Through Thumbnails</h2>
+  </header>
 
-  <img class="preview"
-       alt="Styling with a Bandana"
-       src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/152347/bacon.jpg"
-       onmouseover="upDate(this)"
-       onmouseout="undo()">
+  <main>
+    <div id="image">
+      Hover over or focus on an image below to display here.
+    </div>
 
-  <img class="preview"
-       alt="With My Boy"
-       src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/152347/bacon2.JPG"
-       onmouseover="upDate(this)"
-       onmouseout="undo()">
+    <section class="gallery" aria-label="Photo thumbnails">
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80"
+           alt="Mountain valley with a winding river at sunset"
+           onmouseover="upDate(this)"
+           onmouseleave="undo()"
+           onfocus="upDate(this)"
+           onblur="undo()">
 
-  <img class="preview"
-       alt="Young Puppy"
-       src="https://s3-us-west-2.amazonaws.com/s.cdpn.io/152347/bacon3.jpg"
-       onmouseover="upDate(this)"
-       onmouseout="undo()">
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1518791841217-8f162f1e1131?auto=format&fit=crop&w=600&q=80"
+           alt="Tabby cat resting indoors looking toward the camera"
+           onmouseover="upDate(this)"
+           onmouseleave="undo()"
+           onfocus="upDate(this)"
+           onblur="undo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=80"
+           alt="Misty green hills under morning fog"
+           onmouseover="upDate(this)"
+           onmouseleave="undo()"
+           onfocus="upDate(this)"
+           onblur="undo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80"
+           alt="Sandy beach shoreline with gentle ocean waves"
+           onmouseover="upDate(this)"
+           onmouseleave="undo()"
+           onfocus="upDate(this)"
+           onblur="undo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=80"
+           alt="Snow-capped peaks under a clear night sky"
+           onmouseover="upDate(this)"
+           onmouseleave="undo()"
+           onfocus="upDate(this)"
+           onblur="undo()">
+
+      <img class="preview"
+           src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=600&q=80"
+           alt="Sunlight filtering through tall forest trees"
+           onmouseover="upDate(this)"
+           onmouseleave="undo()"
+           onfocus="upDate(this)"
+           onblur="undo()">
+    </section>
+  </main>
 
 </body>
 </html>
