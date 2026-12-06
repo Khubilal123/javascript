@@ -1,17 +1,17 @@
 function upDate(previewPic) {
-  // 1. Check that the event triggers
   console.log("upDate triggered");
+  console.log("alt:", previewPic.alt);
+  console.log("src:", previewPic.src);
 
-  // 2. Log alt text and image source to verify values
-  console.log("Alt:", previewPic.alt);
-  console.log("Src:", previewPic.src);
+  const imageDiv = document.getElementById("image");
+  imageDiv.innerHTML = previewPic.alt;
+  imageDiv.style.backgroundImage = "url('" + previewPic.src + "')";
+}
 
-  // 3. Select the main display element (#image)
-  const displayDiv = document.getElementById("image");
+function undo() {
+  console.log("undo triggered");
 
-  // 4. Update the text to match the hovered image's alt text
-  displayDiv.innerHTML = previewPic.alt;
-
-  // 5. Update the background image URL
-  displayDiv.style.backgroundImage = "url('" + previewPic.src + "')";
+  const imageDiv = document.getElementById("image");
+  imageDiv.style.backgroundImage = "url('')";
+  imageDiv.innerHTML = "Hover over an image below to display here.";
 }
